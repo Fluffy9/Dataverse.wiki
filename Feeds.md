@@ -1,0 +1,33 @@
+# Feed Overview
+Feeds provide data to be submitted on-chain. Anyone can set up and register a new feed so be sure to use only ones that: 
+* You set up yourself
+* You trust
+* Have verified the source code
+
+# BasicAPI Feed
+The BasicAPI Feed is created by Dataverse to enable fetching of any API data. The input URL/IPFS hash should link to JSON data in this format: 
+
+```
+{url: "http://yoururl.com", path: ["0", "text"]}
+```
+
+The `url` field should be the API you want to fetch. Use the `path` field to return a specific subsect of the data. If your data is inside an array, use the array index in the path field. The resulting is passed back to your smart contract as a string. Check out the [source code](https://github.com/Fluffy9/Dataverse-Server/)
+
+# Building a feed
+To build your own feed you simply need to:
+1. Choose a private key that your feed will use to sign. Add this key to the Registry 
+2. Set up a server to receive an input URL/IPFS hash
+3. ??? (get data based of the input file)
+4. Return a signed message that includes the input URL/IPFS hash, the resulting data as a string, and a timestamp in seconds. Like so: 
+```
+        let encoded = ethers.utils.defaultAbiCoder.encode([ "string", "string", "uint256" ], [req.query.input, message, Math.trunc(Date.now()/1000)])
+        const signature = await wallet.signMessage(ethers.utils.arrayify(ethers.utils.keccak256(encoded)));
+        message = { 
+            data: encoded,
+            signature: signature
+        }
+```
+Ensure you instruct the consumers of your feed to format their input file in whatever way makes sense for your application. This could be some JSON data or anything else. Similarly, make it known what data you'll return and in what format. Your can write your feed service in any language you want, and use any method of delivery. This may be an API endpoint or a downloadable file. You may even charge for access to the data. Make sure you publish instructions so that keepers know how to utilize your feed. 
+ 
+# Decentralizing your feed
+It's also recommended that you make the source code to your feed public and auditable to help build trust. You may also want to use a decentralized compute solution to host the server for your feed. Take a look at the source code of our 
