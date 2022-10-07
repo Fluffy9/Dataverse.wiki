@@ -1,4 +1,3 @@
-# Feed Overview
 Feeds provide data to be submitted on-chain. Anyone can set up and register a new feed so be sure to use only ones that: 
 * You set up yourself
 * You trust
