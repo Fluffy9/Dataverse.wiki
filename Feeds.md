@@ -12,6 +12,13 @@ The BasicAPI Feed is created by Dataverse to enable fetching of any API data. Th
 
 The `url` field should be the API you want to fetch. Use the `path` field to return a specific subsect of the data. If your data is inside an array, use the array index in the path field. The resulting is passed back to your smart contract as a string. Check out the [source code](https://github.com/Fluffy9/Dataverse-Server/)
 
+## Endpoints
+Server 1: [http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/api?input=http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test](http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/api?input=http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test) 
+
+Example Input: [http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test](http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test)
+
+ 
+
 # Building a feed
 To build your own feed you simply need to:
 1. Choose a private key that your feed will use to sign. Add this key to the Registry 
