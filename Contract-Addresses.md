@@ -1,7 +1,7 @@
 # Registry Contracts
 | Blockchain  | DVRegistry |
 | ------------- | ------------- |
-| Klaytn Baobab (Testnet) | [0xAbd3a6A0e3748C3c31A0f470037C257c79B933fc](https://baobab.scope.klaytn.com/account/0xabd3a6a0e3748c3c31a0f470037c257c79b933fc)  |
+| Klaytn Baobab (Testnet) | [0x50c78172549FA69e7dBB2e97D88cD4EF578248f3](https://baobab.scope.klaytn.com/account/0x50c78172549FA69e7dBB2e97D88cD4EF578248f3)  |
 
 # Oracle Signer Addresses
 | Oracle  | Address |
