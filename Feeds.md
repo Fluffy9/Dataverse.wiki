@@ -12,11 +12,20 @@ The BasicAPI Feed is created by Dataverse to enable fetching of any API data. Th
 
 The `url` field should be the API you want to fetch. Use the `path` field to return a specific subsect of the data. If your data is inside an array, use the array index in the path field. The resulting is passed back to your smart contract as a string. Check out the [source code](https://github.com/Fluffy9/Dataverse-Server/)
 
+## Requesting Data
+Send a `GET` request to the API server endpoint. The URL/IPFS has should be a query parameter named `input`
+`GET https://{SERVER}/api?input={URL/IPFS hash}`
+
 ## Endpoints
 Server 1: [http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/api?input=http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test](http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/api?input=http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test) 
 
 Example Input: [http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test](http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test)
 
+## Response
+The response will be a JSON object with the required `data` field and a `signature` field
+```
+{"data":"0x000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000c0000000000000000000000000000000000000000000000000000000006347180b000000000000000000000000000000000000000000000000000000000000003b687474703a2f2f68386a6d6e6e3066646c64333962326870316c357630633661382e696e67726573732e616b742e636f6d70757465722f746573740000000000000000000000000000000000000000000000000000000000000000000000000b6874747062696e2e6f7267000000000000000000000000000000000000000000","signature":"0x5889ed90de597032c03d71655f6e67c2945656a4f1e1f1a147784cfbe50fad0f1b41c443cbe3ac60eb6ec072a8afaf21501fdab5b99533e1f96c550c790c3e1c1c"}
+```
  
 
 # Building a feed
