@@ -13,6 +13,9 @@ The BasicAPI Feed is created by Dataverse to enable fetching of any API data. Th
 The `url` field should be the API you want to fetch. Use the `path` field to return a specific subsect of the data. If your data is inside an array, use the array index in the path field. The resulting is passed back to your smart contract as a string. Check out the [source code](https://github.com/Fluffy9/Dataverse-Server/)
 
 ## Requesting Data
+
+_**The feed can be slow sometimes for whatever reason. If so, refresh the page**_
+
 Send a `GET` request to the API server endpoint. The URL/IPFS has should be a query parameter named `input`
 `GET https://{SERVER}/api?input={URL/IPFS hash}`
 
