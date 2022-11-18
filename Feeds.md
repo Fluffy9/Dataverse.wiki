@@ -17,7 +17,7 @@ The `url` field should be the API you want to fetch. Use the `path` field to ret
 _**The feed can be slow sometimes for whatever reason. If so, refresh the page**_
 
 Send a `GET` request to the API server endpoint. The URL/IPFS has should be a query parameter named `input`
-`GET https://{SERVER}/api?input={URL/IPFS hash}`
+`GET http://{SERVER}/api?input={URL/IPFS hash}`
 
 ## Endpoints
 Server 1: [http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/api?input=http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test](http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/api?input=http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test) 
