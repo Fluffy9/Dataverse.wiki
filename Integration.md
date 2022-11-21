@@ -2,6 +2,7 @@ To integrate a feed into your smart contract, all you need to do is add a reques
 * Make sure your bounty is high enough to be profitable for the keepers. Take into consideration the price of the data feed you want to use (if there is a fee) as well any network fees. 
 * Ensure the `onDVRequestFilled` function reverts if `msg.sender` is not the registry contract.
 See the solidity example below
+* A limited amount of gas will be sent to callback functions. Ensure you're not making extraneous computationally expensive actions in the callback or it may never be called.
 
 ```
 pragma solidity 0.8.7;
@@ -45,7 +46,9 @@ contract Integration {
 }
 ```
 
-Near scaffold
+## Near scaffold
+
+The same applies for Near however, there is currently no Keeper support so requests are filled by the data provider. 
 
 ```
 // Find all our documentation at https://docs.near.org
