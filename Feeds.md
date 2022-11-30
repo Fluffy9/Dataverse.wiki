@@ -20,9 +20,9 @@ Send a `GET` request to the API server endpoint. The URL/IPFS has should be a qu
 `GET http://{SERVER}/api?input={URL/IPFS hash}`
 
 ## Endpoints
-Server 1: [http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/api?input=http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test](http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/api?input=http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test) 
+Server 1: [http://bm5b3m3371fph2ju1e0b15ei9k.ingress.bdl.computer//api?input=http://bm5b3m3371fph2ju1e0b15ei9k.ingress.bdl.computer/test](http://bm5b3m3371fph2ju1e0b15ei9k.ingress.bdl.computer/api?input=http://bm5b3m3371fph2ju1e0b15ei9k.ingress.bdl.computer/test) 
 
-Example Input: [http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test](http://h8jmnn0fdld39b2hp1l5v0c6a8.ingress.akt.computer/test)
+Example Input: [http://bm5b3m3371fph2ju1e0b15ei9k.ingress.bdl.computer/test](http://bm5b3m3371fph2ju1e0b15ei9k.ingress.bdl.computer/test)
 
 ## Response
 The response will be a JSON object with the required `data` field and a `signature` field
